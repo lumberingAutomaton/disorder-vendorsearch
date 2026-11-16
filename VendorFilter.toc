@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: VendorFilter
+## Notes: Adds a search box to the vendor window that hides items not matching the text.
+## Version: 1.1.0
+## SavedVariables: VendorFilterDB
+
+VendorFilter.lua
+Checklist.lua
