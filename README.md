@@ -10,10 +10,6 @@ A World of Warcraft: Forever addon that adds a search box to the vendor window. 
 - Clicking, buying, buying stacks, tooltips and items that cost tokens or currency all work as usual.
 - The filter clears when you close the vendor.
 
-## Test checklist
-
-When you open a vendor, a checklist appears beside the window listing what to try. Each check is marked `[here]` if the open vendor can test it, or `[n/a]` if you need a different vendor. Tick **Never show again** to turn it off, and type `/vendorfilter checklist` to bring it back.
-
 ## Install
 
 Copy or symlink this folder into `World of Warcraft/_forever_/Interface/AddOns/VendorFilter`, then restart the game.
