@@ -1,6 +1,7 @@
 ## Interface: 16001
-## Title: VendorFilter
+## Title: Disorder - Vendor Search
+## Category: Disorder
 ## Notes: Adds a search box to the vendor window that hides items not matching the text.
 ## Version: 1.2.0
 
-VendorFilter.lua
+VendorSearch.lua

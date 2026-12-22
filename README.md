@@ -1,4 +1,4 @@
-# VendorFilter
+# Disorder - Vendor Search
 
 A World of Warcraft: Forever addon that adds a search box to the vendor window. Type part of an item name and only the matching items are shown.
 
@@ -12,7 +12,7 @@ A World of Warcraft: Forever addon that adds a search box to the vendor window. 
 
 ## Install
 
-Copy or symlink this folder into `World of Warcraft/_forever_/Interface/AddOns/VendorFilter`, then restart the game.
+Copy or symlink this folder into `World of Warcraft/_forever_/Interface/AddOns/Disorder_VendorSearch`, then restart the game.
 
 ## Compatibility
 

@@ -1,4 +1,4 @@
--- VendorFilter: type in the box on the vendor window to hide items whose
+-- Disorder - Vendor Search: type in the box on the vendor window to hide items whose
 -- names don't contain the text (case-insensitive). Clear it to show all.
 --
 -- Blizzard's MerchantFrame_UpdateMerchantInfo always paints slot i with
@@ -178,7 +178,7 @@ end
 
 -- Search box ---------------------------------------------------------------
 
-local box = CreateFrame("EditBox", "VendorFilterSearchBox", MerchantFrame, "SearchBoxTemplate")
+local box = CreateFrame("EditBox", "Disorder_VendorSearchBox", MerchantFrame, "SearchBoxTemplate")
 box:SetAutoFocus(false)
 box:SetMaxLetters(60)
 -- Flush with the right edge, same inset Blizzard uses for its dropdown.
